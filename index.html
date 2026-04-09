@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dear Yav Sreynut • Congratulations from Coffee Bridge BKK</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Poppins', sans-serif;
+        color: #f5e8c7;
+        min-height: 100vh;
+        overflow-x: hidden;
+        position: relative;
+      }
+
+      /* Dark Club Background */
+      body::before {
+        content: '';
+        position: fixed;
+        inset: 0;
+        background: radial-gradient(
+          circle at center,
+          #1a0f08 0%,
+          #2c1f14 70%,
+          #0a0503 100%
+        );
+        z-index: -3;
+      }
+
+      /* Strong Moving RGB Club Lights */
+      .club-light {
+        position: fixed;
+        inset: 0;
+        z-index: -2;
+        pointer-events: none;
+        background:
+          radial-gradient(
+            circle at 15% 25%,
+            rgba(255, 0, 255, 0.45) 0%,
+            transparent 60%
+          ),
+          radial-gradient(
+            circle at 80% 30%,
+            rgba(0, 255, 255, 0.45) 0%,
+            transparent 60%
+          ),
+          radial-gradient(
+            circle at 35% 75%,
+            rgba(0, 255, 120, 0.4) 0%,
+            transparent 60%
+          ),
+          radial-gradient(
+            circle at 70% 15%,
+            rgba(255, 220, 0, 0.35) 0%,
+            transparent 60%
+          );
+        animation: clubLights 16s linear infinite;
+      }
+
+      .club-light2 {
+        position: fixed;
+        inset: 0;
+        z-index: -2;
+        pointer-events: none;
+        background:
+          radial-gradient(
+            circle at 45% 55%,
+            rgba(255, 0, 120, 0.4) 0%,
+            transparent 55%
+          ),
+          radial-gradient(
+            circle at 25% 80%,
+            rgba(100, 0, 255, 0.35) 0%,
+            transparent 55%
+          );
+        animation: clubLights2 13s linear infinite reverse;
+      }
+
+      @keyframes clubLights {
+        0% {
+          transform: translate(0, 0) rotate(0deg);
+        }
+        100% {
+          transform: translate(45px, -55px) rotate(10deg);
+        }
+      }
+
+      @keyframes clubLights2 {
+        0% {
+          transform: translate(0, 0) rotate(0deg);
+        }
+        100% {
+          transform: translate(-50px, 40px) rotate(-8deg);
+        }
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 40px 20px;
+        position: relative;
+        z-index: 5;
+      }
+
+      header .logo {
+        font-family: 'Playfair Display', serif;
+        font-size: 3.2rem;
+        color: #ff00ff;
+        text-shadow:
+          0 0 30px #00ffff,
+          0 0 60px #ff00ff;
+      }
+
+      .hero h1 {
+        font-family: 'Playfair Display', serif;
+        font-size: 3.9rem;
+        color: #00ffff;
+        text-shadow:
+          0 0 40px #ff00ff,
+          0 0 70px #00ffff;
+      }
+
+      .hero .name {
+        font-size: 2.25rem;
+        color: #fff;
+        text-shadow: 0 0 20px #ff00ff;
+      }
+
+      .message {
+        background: rgba(25, 15, 35, 0.95);
+        padding: 50px 40px;
+        border-radius: 24px;
+        text-align: center;
+        font-size: 1.35rem;
+        line-height: 1.85;
+        box-shadow: 0 0 50px rgba(255, 0, 255, 0.5);
+      }
+
+      .photos-section h2 {
+        color: #00ffff;
+        text-shadow: 0 0 25px #ff00ff;
+      }
+
+      .photo-card {
+        width: 200px;
+        background: #1f150f;
+        padding: 10px;
+        border-radius: 18px;
+        box-shadow: 0 0 35px rgba(0, 255, 255, 0.6);
+        transition: all 0.4s;
+      }
+
+      .photo-card:hover {
+        box-shadow: 0 0 60px rgba(255, 0, 255, 0.9);
+        transform: scale(1.1);
+      }
+
+      .photo-frame {
+        width: 200px;
+        height: 500px;
+        overflow: hidden;
+        border-radius: 12px;
+      }
+
+      .photo-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .celebrate-btn {
+        display: block;
+        margin: 50px auto;
+        background: linear-gradient(45deg, #ff00ff, #00ffff, #ffff00);
+        color: #000;
+        padding: 18px 65px;
+        border: none;
+        border-radius: 50px;
+        font-size: 1.4rem;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 0 50px #ff00ff;
+      }
+
+      .celebrate-btn:hover {
+        box-shadow: 0 0 80px #00ffff;
+        transform: scale(1.1);
+      }
+
+      footer {
+        text-shadow: 0 0 15px #ff00ff;
+      }
+
+      .music-btn {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        background: #ff00ff;
+        color: white;
+        border: none;
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        font-size: 34px;
+        box-shadow: 0 0 40px #00ffff;
+        z-index: 100;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- RGB Club Lights -->
+    <div class="club-light"></div>
+    <div class="club-light2"></div>
+
+    <div class="container">
+      <header>
+        <div class="logo">Coffee Bridge BKK</div>
+      </header>
+
+      <div class="hero">
+        <h1>Congratulations</h1>
+        <div class="name">Dear Yav Sreynut (LeaderMut) 👽</div>
+      </div>
+
+      <div class="message">
+        <p>
+          We are incredibly proud of you, Yav Sreynut!<br /><br />
+
+          You have worked so hard, always giving your best with full dedication
+          and a beautiful smile every single day. Even with so many long hours
+          and countless overtime shifts, you never gave up and always went the
+          extra mile for the team and our customers.<br /><br />
+
+          Because of your endless effort and strong leadership, you truly
+          deserve this promotion. Congratulations on becoming a new
+          <strong>Team Leader</strong> at Coffee Bridge BKK!<br /><br />
+
+          Thank you for everything you do. This moment is all yours.
+        </p>
+      </div>
+
+      <div class="photos-section">
+        <h2>Best Photo</h2>
+        <div
+          class="photos"
+          style="
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+          "
+        >
+          <div class="photo-card">
+            <div class="photo-frame">
+              <img src="1.jpg" alt="Team Moment" />
+            </div>
+            <div class="photo-caption">Team MayMut 🐉</div>
+          </div>
+
+          <div class="photo-card">
+            <div class="photo-frame">
+              <img src="2.jpg" alt="Promotion Moment" />
+            </div>
+            <div class="photo-caption">New Leader 👽</div>
+          </div>
+        </div>
+      </div>
+
+      <button class="celebrate-btn" onclick="launchBigBurst()">
+        🎉 Celebrate Your Success 🎉
+      </button>
+
+      <footer>
+        <p>With love from the Coffee Bridge Team ❤️</p>
+        <p>Phnom Penh • April 2026</p>
+      </footer>
+    </div>
+
+    <!-- Auto Background Music -->
+    <audio id="bgMusic" autoplay loop>
+      <source src="3.mp3" type="audio/mpeg" />
+    </audio>
+
+    <button class="music-btn" id="musicBtn" onclick="toggleMusic()">🔊</button>
+
+    <!-- Continuous Falling Celebrate Squares -->
+    <canvas
+      id="fallingCanvas"
+      style="
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 3;
+      "
+    ></canvas>
+
+    <script>
+      // === AUTO MUSIC ===
+      const music = document.getElementById('bgMusic');
+      const musicBtn = document.getElementById('musicBtn');
+      let isPlaying = true;
+
+      // Try to play automatically when page loads
+      window.addEventListener('load', () => {
+        music.volume = 0.42; // Nice club volume
+        music
+          .play()
+          .then(() => {
+            musicBtn.textContent = '🔊';
+          })
+          .catch(() => {
+            // If autoplay blocked, show muted button
+            musicBtn.textContent = '🔇';
+            isPlaying = false;
+          });
+      });
+
+      function toggleMusic() {
+        if (isPlaying) {
+          music.pause();
+          musicBtn.textContent = '🔇';
+        } else {
+          music.play();
+          musicBtn.textContent = '🔊';
+        }
+        isPlaying = !isPlaying;
+      }
+
+      // === Continuous Falling Squares (Club Celebrate Style) ===
+      const canvas = document.getElementById('fallingCanvas');
+      const ctx = canvas.getContext('2d');
+      let particles = [];
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+
+      class FallingSquare {
+        constructor() {
+          this.x = Math.random() * canvas.width;
+          this.y = Math.random() * canvas.height - canvas.height;
+          this.size = Math.random() * 16 + 9;
+          this.speed = Math.random() * 2.8 + 1.3;
+          this.color = ['#ff00ff', '#00ffff', '#ffff00', '#00ff88', '#ff8800'][
+            Math.floor(Math.random() * 5)
+          ];
+          this.angle = Math.random() * 360;
+          this.rotationSpeed = Math.random() * 7 - 3.5;
+        }
+        update() {
+          this.y += this.speed;
+          this.angle += this.rotationSpeed;
+        }
+        draw() {
+          ctx.save();
+          ctx.translate(this.x, this.y);
+          ctx.rotate((this.angle * Math.PI) / 180);
+          ctx.fillStyle = this.color;
+          ctx.shadowBlur = 25;
+          ctx.shadowColor = this.color;
+          ctx.globalAlpha = 0.9;
+          ctx.fillRect(-this.size / 2, -this.size / 2, this.size, this.size);
+          ctx.restore();
+        }
+      }
+
+      function animateFalling() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        // Keep adding new squares continuously
+        if (particles.length < 95) {
+          for (let i = 0; i < 4; i++) {
+            particles.push(new FallingSquare());
+          }
+        }
+
+        for (let i = particles.length - 1; i >= 0; i--) {
+          particles[i].update();
+          particles[i].draw();
+          if (particles[i].y > canvas.height + 80) {
+            particles.splice(i, 1);
+          }
+        }
+        requestAnimationFrame(animateFalling);
+      }
+
+      // Big burst on Celebrate button
+      function launchBigBurst() {
+        for (let i = 0; i < 150; i++) {
+          particles.push(new FallingSquare());
+        }
+      }
+
+      // Initialize everything
+      window.addEventListener('resize', resizeCanvas);
+      resizeCanvas();
+      animateFalling();
+    </script>
+  </body>
+</html>
